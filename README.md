@@ -55,8 +55,8 @@ A voice-controlled mobile manipulator built to assist elderly users with everyda
 Built as one integrated system across three subsystems:
 
 - **AGV Chassis** — Orin Nano + STM32 main control, hub-motor drive with dedicated drivers. SLAM working; Nav2 stack still in progress.
-- **ROS2 Voice Service** — natural-language interface for end-to-end task instructions. Basic pipeline shipped; currently exploring end-to-end models to cut interaction latency.
-- **[so101-visual-servo](https://github.com/XWen1024/so101-visual-servo)** — visual servo grasping module for a LeRobot SO-101 arm. Working on integrating LiDAR / laser ranging for finer pose adjustment.
+- **[ROS2 Voice Service](https://github.com/XWen1024/ROS2_Voice_Service)** — natural-language interface for end-to-end task instructions. Basic pipeline shipped; currently exploring end-to-end models to cut interaction latency.
+- **[LeRobot-SO101 Visual Servo](https://github.com/XWen1024/LeRobot_SO101_Visual_Servo)** — visual servo grasping module for a LeRobot SO-101 arm. Working on integrating LiDAR / laser ranging for finer pose adjustment.
 
 **Stack:** ROS2 Humble · Jetson Orin Nano · STM32 · Hub motors · LeRobot SO-101 · SLAM · Nav2
 
