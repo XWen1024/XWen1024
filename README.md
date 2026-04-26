@@ -13,12 +13,11 @@
 ---
 
 ## 👋 About
-
+ 
 - 📍 Based in Shenzhen, China
-- 🎓 10th-grade student on the science track
-- 🛠️ Building (and breaking) things since primary school
+- 🎂 17 y/o · first-year senior high student
+- 🛠️ Building (and breaking) things ever since I could hold a screwdriver
 - 🧠 Currently exploring the intersection of **Embodied AI** and **Hardware**
-
 ---
 
 ## 🛠️ Tech Stack
