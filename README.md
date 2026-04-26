@@ -48,7 +48,7 @@
 
 ## 🚀 Featured Projects
 
-### [ROS2 Eldercare Assistive Robot[(https://github.com/XWen1024/ROS2_Eldercare_Robot) &nbsp;`WIP`
+### [ROS2 Eldercare Assistive Robot](https://github.com/XWen1024/ROS2_Eldercare_Robot) &nbsp;`WIP`
 
 A voice-controlled mobile manipulator built to assist elderly users with everyday fetch-and-bring tasks. The user gives a natural-language command — *"go to the table and bring me the bottle"* — and the robot navigates, perceives, and grasps autonomously.
 
